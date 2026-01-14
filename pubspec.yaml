@@ -212,4 +212,7 @@ dependencies:
   pedantic: 1.11.1
   quiver: 3.2.2
   yaml_edit: 2.2.2
+  google_generative_ai: ^0.4.7
+  speech_to_text: ^7.3.0
+  permission_handler: ^12.0.1
 # PUBSPEC CHECKSUM: 5h4lnl

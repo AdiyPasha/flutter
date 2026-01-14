@@ -1,0 +1,12 @@
+<manifest> (android/app/src/main/AndroidManifest.xml) <application>
+<uses-permission android:name="android.permission.RECORD_AUDIO"/>
+<uses-permission android:name="android.permission.INTERNET"/>
+<uses-permission android:name="android.permission.BLUETOOTH"/>
+<uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
+<uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+
+<manifest>(ios/Runner/Info.plist) <application>
+<key>NSMicrophoneUsageDescription</key>
+<string>We need your microphone to record your viva answers.</string>
+<key>NSSpeechRecognitionUsageDescription</key>
+<string>We need speech recognition to verify your answers.</string>
